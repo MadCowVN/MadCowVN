@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Ngan <img src="evildog.gif" width="64"></h1>
 
 <p align="center">
-  I make games about the people society calls losers:<br>
-  the rejected, the restarting, the players who never go pro.
+  Gamers are still among the people society calls losers. I'm one of them.<br>
+  I make small puzzle games that show what we're actually good at.
 </p>
 
 <p align="center">
@@ -18,16 +18,18 @@
 
 ### 🎯 What I make
 
-Games usually make you the hero: the chosen one, the champion. Most real lives
-look different. People get rejected, start over, and keep trying without anyone
-watching. That includes most competitive players, the ones who grind ranked for
-years and never go pro. I want to make games about them.
+People who play games get called a lot of things: lazy, antisocial, wasting their time.
+Anyone who has played ranked with a duo knows better. You read your teammate without
+a word, wait for the right moment, plan three steps ahead. I make small cooperative
+puzzle games, often without words, where those skills are the whole game.
 
 ### 🚧 Now building
 
-**A job-application game.** You play an ordinary person sending applications,
-collecting rejections, and deciding what to do after each one.
+**A job-application game.** You play a gamer applying for jobs. The skills gaming
+gave you are real, and the application form has no box for any of them.
 *In progress. Repo coming soon.*
+
+**A board game** for a game jam this winter. *More soon.*
 
 ### 🕹️ Games I've built
 
@@ -48,10 +50,11 @@ More on the way. I've got a pile of these I haven't uploaded yet.
   <img src="https://skillicons.dev/icons?i=js,python,c,git,github,vscode" alt="JavaScript, Python, C, Git, GitHub, VS Code">
 </p>
 
-### 🎧 Where the stories come from
+### 🎮 Where the ideas come from
 
-I collect other people's stories. Everyone is carrying something more
-interesting than their job title suggests, and I like finding out what.
+From playing. Years of ranked as MadCowVN, board game nights, and watching
+two people solve something together without saying a word. Every habit
+players have without noticing is a mechanic waiting to happen.
 
 ### 🐍 My contribution graph, being eaten
 
