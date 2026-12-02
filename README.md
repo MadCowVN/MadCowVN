@@ -2,7 +2,7 @@
 
 <p align="center">
   Gamers are still among the people society calls losers. I'm one of them.<br>
-  I make small games about what we're actually good at: reading the other player.
+  I make small games where you learn by playing.
 </p>
 
 <p align="center">
@@ -22,19 +22,19 @@
 ### 🎯 What I make
 
 People who play games get called lazy, or told they are wasting their time.
-Anyone who has played ranked knows better. You spot the bluff before it lands, and
-you know when your duo is ready without a word. I make small games where reading
-the other player is the whole game.
+Anyone who has played ranked knows better: it teaches you to plan ahead and to
+read other people. I make small games where the learning is part of the play,
+so you pick something up without feeling like you are doing homework.
 
 ### 🚧 Now building
 
 **[The Last Verdict](https://madcowvn.itch.io/the-last-verdict).** A courtroom card game
-for two players on one device. One of you is the prosecutor, the other is the defendant.
-Both of you may lie. The three cases come from Vietnamese folk tales.
-*Playable prototype on itch.io, in English and Vietnamese.*
+for two players on one device, built on Vietnamese folk tales. You argue from evidence,
+both of you may lie, and you learn the stories while you play.
+*Playable prototype on itch.io, in English and Vietnamese. I'm developing it further.*
 
-**A job-application game.** Two players fill in one job application together without
-speaking. At the end, the form has no box for the skill they just used.
+**A language-learning game.** A small game for newcomers who are learning a new
+language, where the words come up as part of play.
 *Next up.*
 
 ### 🕹️ Games I've built
@@ -44,7 +44,7 @@ there on screen, moving, embarrassing you in real time.
 
 | Game | Built with | What I added | Play |
 | --- | --- | --- | --- |
-| **[The Last Verdict](https://madcowvn.itch.io/the-last-verdict)** | Browser (from my print-and-play board game) | Two-player bluffing, three folk-tale cases, a twist card halfway through, English and Vietnamese | [In your browser](https://madcowvn.itch.io/the-last-verdict) |
+| **[The Last Verdict](https://madcowvn.itch.io/the-last-verdict)** | Browser (from my print-and-play board game) | Three cases from Vietnamese folk tales, two-player bluffing, a twist card halfway through, English and Vietnamese | [In your browser](https://madcowvn.itch.io/the-last-verdict) |
 | **[Pong](https://github.com/MadCowVN/Pong-Game)** | JavaScript | NPC opponent, freeze move, auto-aim toggle, adjustable ball size | [In your browser](https://madcowvn.github.io/Pong-Game/) |
 | **[Snake](https://github.com/MadCowVN/Snake-Game)** | Python, Pygame | The classic Snake game | Run locally |
 | **[AI Snake](https://github.com/MadCowVN/snake-ai)** | Python | The snake plays by itself: an AI uses search (Greedy, BFS, DFS, Dijkstra, A*) to reach the apples | Run locally |
@@ -60,8 +60,8 @@ More on the way. I've got a pile of these I haven't uploaded yet.
 ### 🎮 Where the ideas come from
 
 From playing: years of ranked as MadCowVN and a lot of board game nights. Also from
-almost five years in customer support, where you learn to read people before they
-say what they need.
+almost five years in customer support, where I explain the same thing in new ways
+until it makes sense.
 Every habit players have without noticing is a mechanic waiting to happen.
 
 ### 🐍 My contribution graph, being eaten
