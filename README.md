@@ -54,7 +54,7 @@ More on the way. I've got a pile of these I haven't uploaded yet.
 ### 🧰 What I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,c,git,github,vscode" alt="JavaScript, Python, C, Git, GitHub, VS Code">
+  <img src="https://skillicons.dev/icons?i=unity,cs,js,python,c,git,github,vscode" alt="Unity, C#, JavaScript, Python, C, Git, GitHub, VS Code">
 </p>
 
 ### 🎮 Where the ideas come from
